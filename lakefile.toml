@@ -1,0 +1,8 @@
+name = "cubical-conservativity"
+defaultTargets = ["CubeSite", "GlueDiagonal"]
+
+[[lean_lib]]
+name = "CubeSite"
+
+[[lean_lib]]
+name = "GlueDiagonal"
